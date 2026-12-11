@@ -18,9 +18,9 @@
 ```go
 type Engineer struct {
     Name     string   // "Bhavesh Garg"
-    Role     string   // "SDE I @ Razorpay · Bengaluru"
+    Role     string   // "SDE"
     Focus    []string // Distributed Systems · Backend · Data Engineering · AI Tooling
-    Past     []string // DeHaat · AarogyaAI · Gojek Tech
+    Past     []string // Razorpay · AlgoUniversity · DeHaat · AarogyaAI · Gojek Tech
     Degree   string   // "B.E. Computer Science"
 }
 ```
